@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "nodemon src/server.js"
   },
   "keywords": [],
   "author": "",
@@ -18,8 +18,16 @@
     "@langchain/groq": "^1.0.2",
     "@langchain/langgraph": "^1.0.4",
     "@langchain/textsplitters": "^1.0.1",
+    "cors": "^2.8.5",
     "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
     "langchain": "^1.1.5",
+    "socket.io": "^4.8.2",
+    "sqlite3": "^5.1.7",
     "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
   }
 }

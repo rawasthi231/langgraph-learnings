@@ -1,9 +1,7 @@
-// import { HuggingFaceTransformersEmbeddings } from "@langchain/community/embeddings/huggingface_transformers";
-// import { RecursiveCharacterTextSplitter } from "@langchain/textsplitters";
 import { MemoryVectorStore } from "@langchain/classic/vectorstores/memory";
-// import { Document } from "@langchain/core/documents";
 import { tool } from "@langchain/core/tools";
 import * as z from "zod";
+
 import { embedDocumentFile } from "../embed_file.js";
 
 // ===================================

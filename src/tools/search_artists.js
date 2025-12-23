@@ -10,11 +10,12 @@ const __dirname = dirname(__filename);
 
 // NOTE: This assumes you have an 'artists.json' file in the same directory.
 const data = JSON.parse(
-  readFileSync(join(__dirname, "../artists.json"), "utf-8")
+  readFileSync(join(__dirname, "../temp/artists.json"), "utf-8")
 );
 
 export const findArtists = tool(
   ({ genre, city, rating, performance_type, sub_genre }) => {
+    console.log('findArtists', { genre, city, rating, performance_type, sub_genre });
     const filteredData = data.filter((artist) => {
       if (
         genre &&
@@ -41,6 +42,7 @@ export const findArtists = tool(
       return true;
     });
 
+    console.log('filteredData', filteredData);
     return `Found ${filteredData.length} artists: ${JSON.stringify(
       filteredData.slice(0, 3)
     )}`;
